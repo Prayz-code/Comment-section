@@ -8,15 +8,8 @@
     }
 
     img{
-        width: 45px;
+        width: 40px;
         border-radius: 50px;
-        margin-right: 10px;
-    }
-
-    .alba-tour{
-        display: inline-block;
-        padding-top: 25px;
-        width: 145px;
     }
 
     .alba{
@@ -37,13 +30,7 @@
         background-color: #e4d1e2;
         font-weight: bold;
         font-size: 14px;
-        border-bottom-left-radius: 8px;
-        border-bottom-right-radius: 8px;
-        border-top-right-radius: 8px;
-        margin-top: 20px;
-        margin-bottom: 10px;
-        padding-left: 25px;
-        padding-right: 25px;
+        border-radius: 8px;
     }
     
 
@@ -52,12 +39,7 @@
         background-color: #ede9a6;
         font-weight: bold;
         font-size: 14px;
-        border-bottom-left-radius: 8px;
-        border-bottom-right-radius: 8px;
-        border-top-right-radius: 8px;
-        margin-top: 20px;
-        padding-left: 30px;
-        padding-right: 30px;
+        border-radius: 8px;
     }
 
     .payroll{
@@ -65,13 +47,7 @@
         background-color: #e4d1e2;
         font-weight: bold;
         font-size: 14px;
-        border-bottom-left-radius: 8px;
-        border-bottom-right-radius: 8px;
-        border-top-right-radius: 8px;
-        margin-top: 20px;
-        margin-bottom: 10px;
-        padding-left: 30px;
-        padding-right: 30px;
+        border-radius: 8px;
     }
 
     
